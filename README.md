@@ -1,35 +1,50 @@
 # NIFTY 50 Stock Market Prediction
 
-A machine-learning project focused on exploring historical NIFTY 50 market data and building a model to predict stock-market trends.
+A machine learning project exploring historical NIFTY 50 market data and predictive modelling.
 
-## Project overview
+## Project Overview
 
-This repository contains the work for a stock-market prediction project using historical market data. The goal is to explore patterns in the data, prepare features, train a prediction model, and evaluate how well it performs.
+This project investigates historical market data to understand trends and explore whether available features can support stock-market predictions. It follows a typical data science workflow, from data inspection and preparation to model development and evaluation.
 
-## Project workflow
+> **Disclaimer:** This is an educational project. Model predictions are not financial advice and should not be used as the sole basis for investment decisions.
 
-1. Load and inspect the historical market dataset.
-2. Clean and prepare the data for modelling.
-3. Explore trends and relationships in the available features.
-4. Train the prediction model.
-5. Evaluate predictions and review model performance.
+## Project Workflow
 
-## Tech focus
+1. Load and inspect the historical NIFTY 50 dataset.
+2. Explore the available variables and their distributions.
+3. Prepare the data for analysis and modelling.
+4. Develop the prediction workflow using the implementation in this repository.
+5. Evaluate predictions using the metrics included in the notebook or source code.
+6. Review limitations and opportunities for improvement.
+
+## Technology Focus
 
 - Python
 - Machine Learning
 - Data analysis and visualisation
-- Time-series / financial data exploration
+- Historical financial data
 
-## Getting started
+## Getting Started
 
-1. Clone this repository.
-2. Open the notebook or source files included in the repository.
-3. Install the dependencies used by the project.
-4. Run the notebook or script from the first step.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Chandeep18/Stock_market_pred-NIFTY-50-.git
+   cd Stock_market_pred-NIFTY-50-
+   ```
+2. Open the notebook or source files in the repository.
+3. Install the dependencies imported by the project.
+4. Make sure the dataset is available at the location expected by the code.
+5. Run the notebook or script from the beginning.
 
-> **Note:** Model details, dataset source, evaluation metrics, and exact run commands should be added after confirming the final implementation in this repository.
+## Evaluation & Results
+
+Refer to the notebook or source code for the exact model, features, evaluation metrics, and reported results. Performance should be interpreted in the context of the data period and validation method used.
+
+## Skills Demonstrated
+
+Data exploration · Data preparation · Predictive modelling · Model evaluation · Python
 
 ## Author
 
-[Chandeep18](https://github.com/Chandeep18)
+**Chandeep Rekhapalli**  
+[GitHub Profile](https://github.com/Chandeep18)
